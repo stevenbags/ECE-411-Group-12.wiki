@@ -1,10 +1,10 @@
-10/12/2017 
+## 10/12/2017 
 
-Last Week:
+### Last Week:
 
 Decide on possible projects.
 
-Next Week:
+### Next Week:
 
 Decide project and prepare proposal.
 
