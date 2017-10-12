@@ -6,6 +6,6 @@
 
 [Dario Lopez](https://github.com/stevenbags/ECE-411-Group-12/wiki/Dario-Lopez)
 
-[Celena Ponce]
+[Celena Ponce](https://github.com/stevenbags/ECE-411-Group-12/wiki/Celena-Ponce)
 
 [Kimi Owens]
