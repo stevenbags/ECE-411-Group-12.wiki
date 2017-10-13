@@ -5,9 +5,7 @@ Dario Mazariegos Lopez
 
 Kimi Owens
 
-Celena Ponce  
-
-
+Celena Ponce   
 Version 1
 
 October 19, 2017
