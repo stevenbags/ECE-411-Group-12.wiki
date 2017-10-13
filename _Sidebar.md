@@ -1,6 +1,9 @@
 ## Wiki
 [Home](https://github.com/stevenbags/ECE-411-Group-12/wiki)
 
+## Project Design Specification
+[LCR Meter](https://github.com/stevenbags/ECE-411-Group-12/wiki/Project-Design-Specification)
+
 ## Weekly Progress Reports
 [Steven Bagdasarians](https://github.com/stevenbags/ECE-411-Group-12/wiki/Steven-Bagdasarians)
 
