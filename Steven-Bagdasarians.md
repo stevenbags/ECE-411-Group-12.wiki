@@ -2,11 +2,11 @@
 
 ### Last Week:
 
-Decide on possible projects.
+* Decide on possible projects.
 
 ### Next Week:
 
-Decide project and prepare proposal.
+* Decide project and prepare proposal.
 
 ## 10/22/2017
 
