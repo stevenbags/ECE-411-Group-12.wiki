@@ -14,4 +14,4 @@
 [Kimi Owens](https://github.com/stevenbags/ECE-411-Group-12/wiki/Kimi-Owens)
 
 ## Preliminary Schematic
-[EAGLECAD Schematic]
+[EAGLECAD Schematic](files/Group 12.sch "Schematic")
