@@ -12,3 +12,6 @@
 [Celena Ponce](https://github.com/stevenbags/ECE-411-Group-12/wiki/Celena-Ponce)
 
 [Kimi Owens](https://github.com/stevenbags/ECE-411-Group-12/wiki/Kimi-Owens)
+
+## Preliminary Schematic
+[EAGLECAD Schematic]
