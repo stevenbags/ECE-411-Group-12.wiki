@@ -5,3 +5,10 @@
 * Created Project Design Specifications (Usability & Marketing requirements, edited doc)
 #### Next Week
 * Complete preliminary schematic
+    
+## October 26, 2017
+#### Last Week
+* 
+#### Next Week
+* Complete final schematic of circuit
+* Complete a project schedule
