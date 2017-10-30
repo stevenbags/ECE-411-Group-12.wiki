@@ -12,3 +12,9 @@
 #### Next Week
 * Complete final schematic of circuit
 * Complete a project schedule
+
+## November 2, 2017
+#### Last Week
+* Create Project Schedule
+#### Next Week
+* 
