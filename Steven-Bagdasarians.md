@@ -18,3 +18,17 @@
 ### Next Week:
 
 * Complete preliminary schematic and begin prototyping and testing.
+
+## 10/29/217
+
+### Last Week:
+
+* Completed preliminary schematic.
+* Setup a prototype test circuit.
+* Could not upload code to arduino, need correct library.
+
+### Next Week:
+
+* Download needed arduino libraries to test circuit.
+* Finalize schematic.
+* Continue prototype testing.
