@@ -13,5 +13,8 @@
 
 [Kimi Owens](https://github.com/stevenbags/ECE-411-Group-12/wiki/Kimi-Owens)
 
-## Preliminary Schematic
+## Final Schematic
 [EAGLECAD Schematic](https://github.com/stevenbags/ECE-411-Group-12)
+
+## Project Schedule
+[Microsoft Project](https://github.com/stevenbags/ECE-411-Group-12)
