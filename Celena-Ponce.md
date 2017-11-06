@@ -1,4 +1,5 @@
 11/5/17
+
 **This week:** Finished final schematic, started preliminary layout using one layer for horizontal and one layer for vertical routing
 
 **Next week:** Finalize layout, meet with team regarding detailed design
