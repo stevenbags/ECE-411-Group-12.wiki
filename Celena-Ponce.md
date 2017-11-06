@@ -1,3 +1,10 @@
+11/5/17
+**This week:** Finished final schematic, started preliminary layout using one layer for horizontal and one layer for vertical routing
+
+**Next week:** Finalize layout, meet with team regarding detailed design
+
+**Stumbling blocks:** Figuring out power supply, struggles with layout and figuring out how to best arrange everything
+
 10/31/17
 
 **This week:** Met with group regarding project schedule, downloaded Microsoft Project to help with schedule, started final schematic in EAGLE CAD
