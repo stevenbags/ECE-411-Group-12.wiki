@@ -32,3 +32,15 @@
 * Download needed arduino libraries to test circuit.
 * Finalize schematic.
 * Continue prototype testing.
+
+## 11/6/2017
+
+### Last Week:
+
+* Ordered all surface mount components for final board.
+* Tested prototype cicuit. Still needs debugging.  
+
+## Next Week:
+
+* Continue debugging prototype circuit.
+* Finalized bill of materials and order all parts.
