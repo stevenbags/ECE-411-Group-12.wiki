@@ -15,6 +15,12 @@
 
 ## November 2, 2017
 #### Last Week
-* Create Project Schedule
+* Created Project Schedule
+#### Next Week
+* 
+
+## November 9, 2017
+#### Last Week
+* Created block diagrams for detailed design
 #### Next Week
 * 
