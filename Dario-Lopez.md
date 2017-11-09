@@ -19,7 +19,7 @@ We obtained a thru hole 74HC138 Chip to test our circuit. initially, Steven was 
 We think that the high frequency is making noise, and the breadboard is also adding parasitic capacitance to our circuit. This is either making our circuit to oscillate to slow or too fast (making it very unstable). More debugging needs to be done to determine cause of problem. 
 
 Wednesday 11/8/17
-Met with classmate Kimi to work on HW 5 for a short time. Also, She and I worked on HW 5 on The prior day as well.
+Helped Kimi on HW 5 (block diagram) for a short time. Also, She and I worked on HW 5 on The prior day as well.
 
 I emailed the group about the possibility of getting more parts from DG key, specially USB connector for adding power supply to our prototyping board. 
 
@@ -28,5 +28,5 @@ I purchased 6 more 74HC138 chips form surplus gizmos. These chip are backup chip
 We will continue to work on testing this weekend. We need to polish our Layout, Schematic, and touch up our design accordingly. We need to probably meet again soon to discuss progress and requirements. We need to debug and test (lots of debugging this weekend. 
 
  
-
+NEXT WEEK: We will meet again to continue working and look at where we are at.
   
