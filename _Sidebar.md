@@ -23,4 +23,4 @@
 [Preliminary Layout](https://github.com/stevenbags/ECE-411-Group-12)
 
 ## Detailed Design
-[Detailed Design](https://github.com/stevenbags/ECE-411-Group-12)
+[Detailed Design](https://github.com/stevenbags/ECE-411-Group-12/blob/master/Group%2012%20HW%205.pdf)
