@@ -18,3 +18,6 @@
 
 ## Project Schedule
 [Microsoft Project](https://github.com/stevenbags/ECE-411-Group-12)
+
+## Preliminary Layout
+[Preliminary Layout](https://github.com/stevenbags/ECE-411-Group-12)
