@@ -30,3 +30,17 @@ We will continue to work on testing this weekend. We need to polish our Layout, 
  
 NEXT WEEK: We will meet again to continue working and look at where we are at.
   
+Monday 11/13/17 (Date of this entry in wiki)
+Met on Sunday on (11/12/17) to work on breadboard prototype. We tested Circuit on Breadboard. We continue to have issues to measure inductance. 
+We decided to used a PCB board and solder out circuit. This circuit improved our measurement (we were able to measure RLC values) but we still had issues with measuring inductance some inductance. Our circuit still had noise.
+
+We decided to soldered another circuit but this time on a piece of Copper board (New York Style). 
+This board improved our measurement (this style of board reduced the noise dramatically).  We were able to finally measured all RLC values and they were within +- 10 %.
+
+This week our plan is to work on calibration of the Meter and also start getting some data (spread sheet of different Values). Compare this values with RLC meter from Tektroniks Lab. 
+
+We also need to work on layout. Specifically add USB to serie 6 Pin Female part to our lay out. Also we need to add ICSP to our layout. ICSP will be used to booth Arduino libraries to our Atmega chip. 
+
+The group is meeting on Tuesday to work on the above details. 
+
+We are in good shape as of now. we are some kind of certain that our final board will work better (will hopefully be less noise since it will have less wires).  
