@@ -44,3 +44,13 @@
 
 * Continue debugging prototype circuit.
 * Finalized bill of materials and order all parts.
+
+## 11/12/2017
+
+### Last Week:
+
+* Completed debugging prototype circuit. 
+
+### Next Week:
+
+* Work on calibrating prototype for more accurate values. 
