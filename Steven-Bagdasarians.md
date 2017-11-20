@@ -54,3 +54,15 @@
 ### Next Week:
 
 * Work on calibrating prototype for more accurate values. 
+
+## 11/20/2017
+
+### Last Week:
+
+* Successfully removed AtMega328 uP from arduino and got full prototype working.
+* Sent board layout to OSH park.
+
+## Next Week:
+
+* Continue testing prototype for any possible points of error.
+* Assemble and test one OSH park board when they arrive.
