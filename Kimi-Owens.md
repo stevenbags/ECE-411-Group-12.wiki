@@ -24,3 +24,10 @@
 * Created block diagrams for detailed design
 #### Next Week
 * 
+
+## November 20, 2017
+#### Last Week
+* Did research on power supply and ISCP
+* Got feedback for schematic and board layouts/designs
+#### Next Week
+* Create test cases and test plans
