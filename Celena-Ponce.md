@@ -1,3 +1,10 @@
+11/22/17
+**This week:** Met with group regarding test plan, turned in final layout to OSH Park.
+
+**Next week:** Begin implementing test plan
+
+**Stumbling blocks:** Unsure about test plan, need to review slides and textbook regarding writing test plan
+
 11/5/17
 
 **This week:** Finished final schematic, started preliminary layout using one layer for horizontal and one layer for vertical routing
