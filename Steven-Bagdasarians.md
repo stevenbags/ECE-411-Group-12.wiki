@@ -62,7 +62,20 @@
 * Successfully removed AtMega328 uP from arduino and got full prototype working.
 * Sent board layout to OSH park.
 
-## Next Week:
+### Next Week:
 
 * Continue testing prototype for any possible points of error.
 * Assemble and test one OSH park board when they arrive.
+
+## ll/27/2017
+
+### Last Week:
+
+* Created a test plan for boards from OSH Park.
+* Began building up board block by block.
+* Most of board is working, having trouble with Capacitors in the nF range and Resistors below 40 Ohms.
+
+### Next Week:
+
+* Will return to prototype circuit to compare every change made from prototype to final board.
+* Design a case for entire circuit and have completed board working.
