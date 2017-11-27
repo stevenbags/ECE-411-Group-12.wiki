@@ -40,7 +40,7 @@
 * Ordered all surface mount components for final board.
 * Tested prototype cicuit. Still needs debugging.  
 
-## Next Week:
+### Next Week:
 
 * Continue debugging prototype circuit.
 * Finalized bill of materials and order all parts.
