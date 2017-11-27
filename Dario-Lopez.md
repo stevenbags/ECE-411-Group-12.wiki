@@ -44,3 +44,27 @@ We also need to work on layout. Specifically add USB to serie 6 Pin Female part 
 The group is meeting on Tuesday to work on the above details. 
 
 We are in good shape as of now. we are some kind of certain that our final board will work better (will hopefully be less noise since it will have less wires).  
+
+Week 9 (11/26/2017) sunday.
+We received all of our parts in the mail this week.
+we are wiring our board today. testing a unit at a time. following the Testing plan. Power first, then chips functionality by block, then integration testing and then acceptance testing. we probably will only dothe integration testing today and leave the rest to do in week 10 (next week)
+
+We met yesterday, Saturday 11/26/17, to talk about HW 7 (test plan HW). We worked on the HW and look at where we were acording to our schedule. We seem to be ontime and according to schedule. 
+we met last week to integrate our LCR meter blocks into our prototyping board (without using arduino board and only using power supply) and everything seem to be working right. We were able to measure all the values of the capacitors, inductors and resistors. 
+
+Going back to today work, we soldered our power supply part of the circuit and it tested it and it worked, we soldered and tested our arduino chip and it worked, we soldered and tested our LCD display and after some debugging it worked (initially it was not working because we had a wire connected wrong or designed wrong in our layput, but we fixed it and it worked)
+we also soldered and tested the NAND gate chip and it worked. 
+We were able to measure inductors (from uH to mH) and resistors (from 30 ohms to 1 Meg Ohms) for some reason we were not able to measure from 1 ohms to 30 ohms. we might need to fix this this coming week.
+we are having problems with measuring the values of capacitances. we were able to measure 10 pF and 100 uF, but somehow 
+we are not able to measure anything in the nanofarads range. More work needs to be done to fix this. 
+
+FOR NEXT WEEK (WEEK 10), more debuggint needs to be done to fix the capacitor measurement part. 
+We think our problem is in the code.
+We had to add USB to Serial pin connector to our design and also ICSP connector to our design to booth load arduino.
+we updated our CODE but we think we might have a bug. We suspect our Surface mounted NAND gate chip could be also a problem. we migh try to try to create a new prototyping board with the new code and updates we did to our schematic and try to fix the problem there.
+
+
+FOR NOW, this is it.
+
+Thank you!! 
+ 
