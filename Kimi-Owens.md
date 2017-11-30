@@ -31,3 +31,10 @@
 * Got feedback for schematic and board layouts/designs
 #### Next Week
 * Create test cases and test plans
+
+## November 29, 2017
+#### Last Week
+* Wrote test cases for test plan
+* Began working on presentation powerpoint
+#### Next Week
+* Take data from other LCR Meter to compare to ours
