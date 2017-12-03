@@ -1,3 +1,11 @@
+12/3/17
+
+**This week:** Helped finish test plan and update PDS
+
+**Next week:** Finish up presentation and creating baseline document for all passive parts
+
+**Stumbling blocks:** None
+
 11/22/17
 
 **This week:** Met with group regarding test plan, turned in final layout to OSH Park.
