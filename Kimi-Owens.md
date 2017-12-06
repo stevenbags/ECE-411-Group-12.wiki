@@ -38,3 +38,12 @@
 * Began working on presentation powerpoint
 #### Next Week
 * Take data from other LCR Meter to compare to ours
+
+## December 5, 2017
+#### Last Week
+* Completed Test Plan
+* Updated Project Design Specifications
+* Started Presentation slides for demo
+#### Next Week
+* Take data from other LCR Meter to compare to ours
+* Finish Demo Slides 
